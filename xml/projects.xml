@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="projects.xsl"?>
+<portfolio>
+  <owner>
+    <name>Aakash</name>
+    <usn>4MC23CS001</usn>
+  </owner>
+
+  <projects>
+    <project>
+      <title>AutoContext – Adaptive Context Management for LLMs</title>
+      <domain>Machine Learning</domain>
+      <role>Team Project – Model & Evaluation</role>
+      <tech>Python, Transformers, Random Forest, REST</tech>
+      <year>2025</year>
+    </project>
+
+    <project>
+      <title>Virtual BuildMart</title>
+      <domain>Web Development</domain>
+      <role>Full Stack Developer</role>
+      <tech>HTML, CSS, JS, PHP, MySQL</tech>
+      <year>2024</year>
+    </project>
+
+    <project>
+      <title>Multiplicative Cipher Demonstrator</title>
+      <domain>Network Security</domain>
+      <role>Python Developer</role>
+      <tech>Python, CLI</tech>
+      <year>2023</year>
+    </project>
+  </projects>
+</portfolio>

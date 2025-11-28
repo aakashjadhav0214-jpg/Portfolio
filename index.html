@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aakash | Personal Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-dot"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">A<span>K</span></div>
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn-outline">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / PROFILE -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="tagline">Hello, I’m</p>
+          <h1>Aakash</h1>
+          <h2>Computer Science Engineering Student</h2>
+          <p class="hero-desc">
+            Passionate about Web Development, AI and Cybersecurity. I enjoy
+            building clean, functional applications and solving real-world problems
+            through code.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/Aakash_resume.pdf" class="btn-primary" download>Download Resume</a>
+            <a href="#projects" class="btn-secondary">View Projects</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <span class="meta-label">Email</span>
+              <span class="meta-value">youremail@example.com</span>
+            </div>
+            <div>
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Bengaluru, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="profile-pic"></div>
+          <div class="hero-card-body">
+            <h3>Student Profile</h3>
+            <p>USN: <span id="studentUsnDisplay">4MC23CS001</span></p>
+            <p>Branch: Computer Science & Engineering</p>
+            <p>Interests: Web Dev, ML, Security</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A quick snapshot of who I am.</p>
+
+        <div class="about-grid">
+          <div>
+            <p>
+              I am a Computer Science Engineering student with strong fundamentals
+              in programming, algorithms, and web technologies. I like designing
+              user-centric applications with clean UI, optimized backend logic and
+              secure design.
+            </p>
+            <p>
+              Currently exploring AI, data privacy and full-stack development. I enjoy
+              working in teams, participating in hackathons and learning new tools.
+            </p>
+          </div>
+          <div class="about-highlight">
+            <h3>Quick Info</h3>
+            <ul>
+              <li><span>Degree:</span> B.E. in CSE</li>
+              <li><span>Year:</span> 5th Semester</li>
+              <li><span>Portfolio:</span></li>
+              <li><span>Languages:</span> C, Java, Python, JavaScript, PHP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Technical skills I’ve worked with.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5, XHTML, Semantic Layout</li>
+              <li>CSS3, Flexbox, Grid, Responsive Design</li>
+              <li>JavaScript (ES6+), DOM, Events</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Backend</h3>
+            <ul>
+              <li>PHP (Forms, Sessions, Cookies)</li>
+              <li>MySQL (CRUD operations)</li>
+              <li>Basic REST concepts</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Other</h3>
+            <ul>
+              <li>XML, XSLT</li>
+              <li>Git & GitHub</li>
+              <li>Data Structures & Algorithms</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION (TABLE) -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">My academic background.</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Board / University</th>
+                <th>Year of Passing</th>
+                <th>CGPA / %</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.E. in CSE</td>
+                <td>Malnad College of Engineering Hassan</td>
+                <td>VTU</td>
+                <td>2023</td>
+                <td>9.0 CGPA</td>
+              </tr>
+              <tr>
+                <td>PUC / 12th</td>
+                <td>PU College</td>
+                <td>State Board</td>
+                <td>2023</td>
+                <td>95.4%</td>
+              </tr>
+              <tr>
+                <td>SSLC / 10th</td>
+                <td>School</td>
+                <td>State Board</td>
+                <td>2021</td>
+                <td>95.4%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A few selected academic and personal projects.
+        </p>
+
+        <div class="projects-grid">
+  <article class="project-card" data-project="neurovision">
+    <h3>NeuroVision – Intelligent Image Analysis Suite</h3>
+    <p>
+      A machine learning toolkit that performs automated image tagging,
+      anomaly detection, and feature extraction using hybrid CNN-transformer models.
+    </p>
+    <button class="btn-link view-details">View Details</button>
+  </article>
+
+  <article class="project-card">
+    <h3>SmartRent Hub</h3>
+    <p>
+      A property rental management platform offering real-time availability,
+      automated lease processing, and interactive 3D apartment previews.
+    </p>
+    <button class="btn-link view-details">View Details</button>
+  </article>
+
+  <article class="project-card">
+    <h3>SecureChat Encoder</h3>
+    <p>
+      A cybersecurity project demonstrating message encryption and decryption
+      using custom substitution-based cryptographic algorithms in Python.
+    </p>
+    <button class="btn-link view-details">View Details</button>
+  </article>
+</div>
+
+
+        <p class="xml-note">
+          Detailed project metadata is also stored in
+          <code>xml/projects.xml</code> and transformed using
+          <code>projects.xsl</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <ul class="timeline">
+          <li>
+            <span class="timeline-year">2025</span>
+            <div class="timeline-content">
+              <h3>HACK MCE 5.0</h3>
+              <p></p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-year">2025</span>
+            <div class="timeline-content">
+              <h3>Jamboree 2K25</h3>
+              <p></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="cert-list">
+          <li>Python for Everybody – Coursera</li>
+          <li>Web Development Fundamentals – NPTEL</li>
+          <li>Introduction to Cybersecurity – Cisco Networking Academy</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SMALL USN VALIDATION WIDGET -->
+ 
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Feel free to reach out for projects, internships or collaboration.</p>
+
+        <div class="contact-grid">
+        <form id="contactForm" class="contact-form" method="post" action="php/contact_process.php">
+
+
+
+            <div class="form-group">
+              <label for="name">Full Name*</label>
+              <input type="text" id="name" name="name" required>
+              <span class="field-message" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email*</label>
+              <input type="email" id="email" name="email" required>
+              <span class="field-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject*</label>
+              <input type="text" id="subject" name="subject" required>
+              <span class="field-message" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message*</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <span class="field-message" id="messageError"></span>
+            </div>
+
+            <!-- Optional: USN field inside contact too -->
+            <div class="form-group">
+              <label for="contactUsn">USN (for students)</label>
+              <input type="text" id="contactUsn" name="usn" placeholder="4MC23CS001">
+              <span class="field-message" id="contactUsnError"></span>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+            <p class="small-text">* JavaScript validation + PHP insert into MySQL.</p>
+          </form>
+
+          <div class="contact-info">
+            <h3>Connect</h3>
+            <p><strong>Email:</strong> youremail@example.com</p>
+            <p><strong>GitHub:</strong> github.com/yourusername</p>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</p>
+            <p id="cursorCoords" class="cursor-info">
+              Cursor: (x: 0, y: 0)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Aakash. All rights reserved.</p>
+      <p>Developed for Web Programming Laboratory (22CS505).</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
